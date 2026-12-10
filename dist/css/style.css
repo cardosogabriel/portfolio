@@ -662,6 +662,10 @@ html.js :where([class*="taos:"]:not(.taos-init)) {
   display: flex;
 }
 
+.table {
+  display: table;
+}
+
 .grid {
   display: grid;
 }
@@ -1232,11 +1236,6 @@ html.js :where([class*="taos:"]:not(.taos-init)) {
 
   .lg\:grid-cols-3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .lg\:px-10 {
-    padding-left: 2.5rem;
-    padding-right: 2.5rem;
   }
 
   .lg\:py-20 {

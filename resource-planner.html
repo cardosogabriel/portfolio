@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kvalitetskontroll Resource Planner &#183; Gabriel Cardoso</title>
+    <meta name="description" content="Case study: leading discovery, product management and design of the Resource Planner, a new module for a construction SaaS, including the platform's first AI feature.">
+    <meta property="og:title" content="Kvalitetskontroll Resource Planner · Gabriel Cardoso">
+    <meta property="og:description" content="Leading discovery, product management and design of a new B2B SaaS module, from concept to launch.">
+    <meta property="og:url" content="https://cardosogabriel.github.io/portfolio/resource-planner.html">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NS84YSG70V"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-NS84YSG70V');
+    </script>
+    <link rel="stylesheet" href="dist/css/style.css">
+    <link rel="icon" type="image/png" href="dist/img/favicon.png">
+    <script>document.documentElement.classList.add('js')</script>
+  </head>
+  <body class="text-gray-900">
+    <header>
+      <section class="pt-6 px-3 sm:p-8 flex flex-col sm:flex-row justify-between items-center">
+        <h1>
+          <a href="index.html" class="text-xl font-medium tracking-tight">Gabriel<span class="text-accent">Cardoso</span></a>
+        </h1>
+        <nav class="space-x-4 pt-2 pb-6 sm:p-0" aria-label="main">
+          <a href="index.html" class="px-1 leading-8 inline-block hover:border-b-2 hover:border-accent">Home</a>
+          <a href="index.html#projects" class="border-b-2 border-accent px-1 leading-8 inline-block">Projects</a>
+          <a href="https://www.linkedin.com/in/gabrielcardoso/" target="_blank" class="px-1 leading-8 inline-block hover:border-b-2 hover:border-accent transition duration-300">LinkedIn</a>
+        </nav>
+      </section>
+    </header>
+    <main class="pb-8">
+      <!-- Header -->
+      <div class="px-3 delay-[300ms] duration-[600ms] taos:translate-y-[50px] taos:opacity-0">
+        <section id="project-header" class="container mx-auto grid grid-cols-12 bg-gradient-to-bl from-violet-100 to-lime-100 from-50% to-110% rounded-2xl sm:h-72 md:h-64 overflow-hidden">
+          <div class="p-6 sm:py-10 sm:pl-10 col-span-12 sm:col-span-9 md:col-span-8 lg:col-span-6 xl:col-span-5 2xl:col-span-4">
+            <h1 class="text-3xl sm:text-4xl">Kvalitetskontroll <br>Resource Planner</h1>
+            <ul class="mt-6 sm:mt-10 text-lg">
+              <li class="inline-block">Product Discovery</li>
+              <li class="inline-block">Product Management</li>
+              <li class="inline-block">OKRs</li>
+              <li class="inline-block">Product Design</li>
+              <li class="inline-block">AI Product Design</li>
+            </ul>
+          </div>
+          <div class="hidden sm:block sm:col-span-3 md:col-span-4 lg:col-span-6 xl:col-span-7 2xl:col-span-8">
+            <img src="dist/img/planner-header.png" alt="Resource planner projects view on a tilted screen, with project phases and staffing targets" class="object-cover object-left h-full w-full">
+          </div>
+        </section>
+      </div>
+
+      <!-- Container 768 -->
+      <div class="px-3 container lg:max-w-3xl mx-auto delay-[600ms] duration-[600ms] taos:translate-y-[50px] taos:opacity-0">
+        <!-- Summary -->
+        <div class="mt-12 grid md:grid-cols-3 gap-6 text-lg">
+          <div>
+            <p class="font-semibold">Problem</p>
+            <p class="mt-2">Construction companies were planning their people in spreadsheets and across several tools, while competitors already offered a built-in resource planner.</p>
+          </div>
+          <div>
+            <p class="font-semibold">My role</p>
+            <p class="mt-2">Lead Product Designer, also acting as product manager: defined OKRs, led discovery and a cross-functional team of 9 from concept to launch.</p>
+          </div>
+          <div>
+            <p class="font-semibold">Result</p>
+            <p class="mt-2">Launched in Q1 2026. Drove steady adoption and contributed to customer upgrades and new sales within two quarters, with 11 of the 12 most-requested features delivered.</p>
+          </div>
+        </div>
+
+        <h2 class="mt-16 text-accent text-4xl">Discovery</h2>
+
+        <h2 class="mt-12 text-3xl">Customer Interviews</h2>
+        <p class="text-lg mt-4">I <span class="font-semibold">interviewed 6 customers</span>, from small to large companies, to understand how they planned their people, and summarized each interview into a card to compare patterns across company sizes. Customers needed to:</p>
+        <ul class="text-lg mt-4 list-disc list-outside pl-6">
+          <li>See who is available, both short-term and long-term</li>
+          <li>See which employees are assigned to which projects, and when</li>
+          <li>Track staffing shortages or surpluses over time</li>
+          <li>Change staffing numbers mid-project as needs change</li>
+        </ul>
+        <figure class="mt-8">
+          <img src="dist/img/planner-interview-summary.png" alt="Interview summary card with a customer quote, quick facts, insights and wants" class="rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">Summary card from one of the customer interviews.</figcaption>
+        </figure>
+
+        <h2 class="mt-12 text-3xl">Competitive Analysis and Inspiration</h2>
+        <p class="text-lg mt-4">I mapped which planning features competitors offered in a <span class="font-semibold">comparison table</span>, and reviewed planning, Gantt and calendar tools for patterns worth borrowing. <span class="font-semibold">Key takeaways</span>: separate views for different needs (a projects view and a workers view for managers, and a work schedule for workers), color-coded projects, and drag-and-drop to assign people.</p>
+        <figure class="mt-8">
+          <img src="dist/img/planner-competitor-analysis.png" alt="Table comparing planning features across competitors" class="rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">Comparison of planning features across competitors.</figcaption>
+        </figure>
+
+        <h2 class="mt-12 text-3xl">Usability Testing</h2>
+        <p class="text-lg mt-4">Before launch, I ran <span class="font-semibold">usability tests with 5 customer managers</span>. Most found the Resource Planner good-looking, easy to use and intuitive: 4 of the 5 tasks were completed efficiently by all participants. One task, <span class="font-semibold">adding a demand</span>, showed clear usability problems, which we fixed by changing its naming and placement in the UI. The sessions also surfaced <span class="font-semibold">21 opportunities</span> from participants' wants and needs.</p>
+
+        <h2 class="mt-12 text-3xl">Pilot, Launch and Continuous Discovery</h2>
+        <p class="text-lg mt-4">We <span class="font-semibold">piloted the module in December 2025</span> and interviewed 4 pilot companies before the <span class="font-semibold">broad launch in March 2026</span>. Through Q3, I interviewed 7 more companies. Together with feedback from customer success and the in-app feedback form, all insights landed in Productboard, where I <span class="font-semibold">categorized them and used them to prioritize the roadmap</span>, delivering 11 of the 12 most-requested features.</p>
+        <figure class="mt-8">
+          <img src="dist/img/planner-productboard.png" alt="Resource planner feature requests in Productboard, sorted by number of customer insights" class="rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">Customer insights categorized in Productboard. Features marked in green have shipped.</figcaption>
+        </figure>
+
+        <h2 class="mt-16 text-accent text-4xl">Design</h2>
+
+        <h2 class="mt-12 text-3xl">From a Timeline to a Planning Workspace</h2>
+        <p class="text-lg mt-4">The initial design, based on earlier product requirements, showed only a <span class="font-semibold">projects timeline</span>. Discovery showed that this wasn't enough: to staff a project, managers need to see who is available at the same time. So I made two key decisions:</p>
+        <ul class="text-lg mt-4 list-disc list-outside pl-6">
+          <li><span class="font-semibold">Workers below the timeline</span>, so managers can see people's availability while planning projects.</li>
+          <li><span class="font-semibold">Switching between a projects view and a workers view</span>, answering the two core questions: "Who is working on this project?" and "What is this person working on?"</li>
+        </ul>
+      </div>
+
+      <!-- Container 1536 -->
+      <div class="px-3 container mx-auto">
+        <figure class="mt-8">
+          <div class="grid md:grid-cols-2 gap-6">
+            <img src="dist/img/planner-projects-view.png" alt="Resource planner projects view, with a project timeline and its scheduled workers" class="rounded-2xl border border-slate-200">
+            <img src="dist/img/planner-workers-view.png" alt="Resource planner workers view, with each worker's projects and absences" class="rounded-2xl border border-slate-200">
+          </div>
+          <figcaption class="mt-4 text-medium">Projects view (left) and workers view (right).</figcaption>
+        </figure>
+      </div>
+
+      <!-- Container 768 -->
+      <div class="px-3 container lg:max-w-3xl mx-auto">
+        <h2 class="mt-12 text-3xl">Iterating After Launch</h2>
+        <p class="text-lg mt-4">After launch, we kept shipping improvements based on what we learned: <span class="font-semibold">project phases, external workers, a daily summary and staffing targets</span>. I showed each one to customers during interviews before it shipped, and incorporated their feedback into the final solution.</p>
+      </div>
+
+      <!-- Container 1536 -->
+      <div class="px-3 container mx-auto">
+        <figure class="mt-8">
+          <img src="dist/img/planner-computer-frame.png" alt="Laptop showing the resource planner with project phases, staffing targets and an external worker" class="rounded-2xl">
+          <figcaption class="mt-4 text-medium">Project phases, staffing targets and external workers, shipped after launch.</figcaption>
+        </figure>
+      </div>
+
+      <!-- Container 768 -->
+      <div class="px-3 container lg:max-w-3xl mx-auto">
+        <h2 class="mt-16 text-accent text-4xl">AI Assistant</h2>
+        <p class="text-lg mt-4">To help planners work faster, I designed <span class="font-semibold">the platform's first AI feature</span>: an assistant that suggests which workers to allocate to projects, resolves scheduling conflicts and provides planning analytics. I defined the use cases, selected the companies for the pilot and designed the experience, which is now <span class="font-semibold">in pilot with 12 customer companies</span>.</p>
+      </div>
+
+      <!-- Container 1536 -->
+      <div class="px-3 container mx-auto">
+        <figure class="mt-8">
+          <img src="dist/img/planner-ai-assistant.png" alt="Resource Planner AI panel suggesting available workers for a project, with a button to schedule the selected workers" class="rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">The AI assistant suggesting available workers for a project, ready to schedule in one click.</figcaption>
+        </figure>
+      </div>
+
+      <!-- Container 768 -->
+      <div class="px-3 container lg:max-w-3xl mx-auto">
+        <section>
+          <h2 class="mt-16 text-accent text-4xl">Takeaways</h2>
+          <ul class="text-lg mt-4 list-disc list-outside pl-6">
+            <li>This was the first project at Kvalitetskontroll to start with user research from the very beginning.</li>
+            <li>I led close collaboration between design, customer success and engineering, which raised the quality of the final product.</li>
+            <li>Continuous discovery helped us keep improving the solution and growing adoption and conversion.</li>
+            <li>The AI assistant is the platform's first AI feature, and customers were excited to try it.</li>
+            <li>Taking on the product manager role showed me how defining OKRs and prioritizing with real customer data lead to better design decisions.</li>
+          </ul>
+        </section>
+        <hr class="mt-16 border-slate-200">
+      </div>
+
+      <!-- Container 1024 -->
+      <div class="px-3 container lg:max-w-5xl mx-auto">
+        <!-- More Projects -->
+        <div class="delay-[150ms] duration-[600ms] taos:translate-y-[50px] taos:opacity-0">
+          <h2 class="mt-16 text-accent text-4xl">More Projects</h2>
+          <div class="mt-8 grid gap-6 md:grid-cols-3">
+            <a href="sauce-labs-billing.html" class="rounded-2xl bg-background hover:bg-violet-100 pb-8 block transition duration-300 overflow-hidden">
+              <img src="dist/img/sl-billing.png" alt="MacBook with the Sauce Labs pricing page" class="hover:scale-110 transition duration-300">
+              <div class="px-6 xl:px-10">
+                <h3 class="text-xl xl:text-2xl font-medium">Sauce Labs billing</h3>
+                <p class="mt-2 uppercase text-medium">Product Design</p>
+              </div>
+            </a>
+            <a href="awake-app.html" class="rounded-2xl bg-background hover:bg-violet-100 pb-8 block transition duration-300">
+              <img src="dist/img/awake.png" alt="iPhone with the Awake application" class="hover:scale-110 transition duration-300">
+              <div class="px-6 xl:px-10">
+                <h3 class="text-xl xl:text-2xl font-medium">Awake mobile application</h3>
+                <p class="mt-2 uppercase text-medium">Product Design</p>
+              </div>
+            </a>
+            <a href="bhakti-marga-website.html" class="rounded-2xl bg-background hover:bg-violet-100 pb-8 block transition duration-300">
+              <img src="dist/img/bm-website.png" alt="iPad with the Bhakti Marga website" class="hover:scale-110 transition duration-300">
+              <div class="px-6 xl:px-10">
+                <h3 class="text-xl xl:text-2xl font-medium">Bhakti Marga website</h3>
+                <p class="mt-2 uppercase text-medium">UI/UX Design</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interested in working together? -->
+      <section class="mx-3">
+        <div class="mt-16 mx-auto p-12 container bg-gradient-to-bl from-violet-100 to-lime-100 from-50% to-110% rounded-2xl ">
+          <h2 class="text-4xl text-center">Interested in working together?</h2>
+          <p class="text-lg text-center mt-4">Drop me a line and I'll be happy to get back to you :)</p>
+          <div class="text-center mt-10">
+            <a href="mailto:gabrielcardosodesign@gmail.com" class="inline-block text-xl font-medium px-6 py-3 text-white bg-accent hover:bg-accentHover rounded-xl border-accent hover:border-accentHover border-2 m-2 transition duration-300">Contact Me</a>
+            <a href="https://www.linkedin.com/in/gabrielcardoso/" target="_blank" class="inline-block text-xl font-medium px-6 py-3 text-accent hover:bg-accentHover hover:text-white rounded-xl border-accent hover:border-accentHover border-2 m-2 transition duration-300">View my LinkedIn</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <div class="mx-3">
+        <div class="container mx-auto">
+          <hr class="mt-16 border-slate-200">  
+          <p class="text-medium text-sm mt-4 text-center">Designed with <span class="text-accent">&#x2665;</span> in Figma. Coded with fun with Tailwind CSS.</p>
+        </div>  
+      </div>
+      
+      <!-- Go to Top -->
+      <div class="fixed bottom-8 right-8">
+        <a href="#" id="scroll-to-top" class="bg-accent hover:bg-accentHover rounded-full w-16 h-16 flex items-center justify-center drop-shadow-md opacity-0 transition duration-300">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="white" class="h-8"><!--! Font Awesome Pro 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d="M6.101 261.899L25.9 281.698c4.686 4.686 12.284 4.686 16.971 0L198 126.568V468c0 6.627 5.373 12 12 12h28c6.627 0 12-5.373 12-12V126.568l155.13 155.13c4.686 4.686 12.284 4.686 16.971 0l19.799-19.799c4.686-4.686 4.686-12.284 0-16.971L232.485 35.515c-4.686-4.686-12.284-4.686-16.971 0L6.101 244.929c-4.687 4.686-4.687 12.284 0 16.97z"/></svg>    
+        </a>
+      </div>
+    </main>
+    <script src="dist/js/script.js"></script>
+    <script src="https://unpkg.com/taos@1.0.5/dist/taos.js"></script>
+  </body>
+</html>

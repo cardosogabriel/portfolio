@@ -25,7 +25,6 @@
         <nav class="space-x-4 pt-2 pb-6 sm:p-0" aria-label="main">
           <a href="index.html" class="px-1 leading-8 inline-block hover:border-b-2 hover:border-accent">Home</a>
           <a href="index.html#projects" class="border-b-2 border-accent px-1 leading-8 inline-block">Projects</a>
-          <a href="https://drive.google.com/file/d/1zgyxDFRftvnjLTEnl08eLaLY6-R9ZcaF/view?usp=sharing" target="_blank" class="px-1 leading-8 inline-block hover:border-b-2 hover:border-accent transition duration-300">Resumé</a>
           <a href="https://www.linkedin.com/in/gabrielcardoso/" target="_blank" class="px-1 leading-8 inline-block hover:border-b-2 hover:border-accent transition duration-300">LinkedIn</a>
         </nav>
       </section>
@@ -37,12 +36,12 @@
           <div class="p-6 sm:py-10 sm:pl-10 col-span-12 sm:col-span-9 md:col-span-8 lg:col-span-6 xl:col-span-5 2xl:col-span-4">
             <h1 class="text-3xl sm:text-4xl">Sauce Labs <br>New Billing Model</h1>
             <ul class="mt-6 sm:mt-10 text-lg">
-              <li class="inline-block">User research</li> 
-              <li class="inline-block">Wireframing</li>
-              <li class="inline-block">Content Definition</li>
+              <li class="inline-block">User Research</li>
               <li class="inline-block">Prototyping</li>
               <li class="inline-block">Usability Testing</li>
               <li class="inline-block">Visual Design</li>
+              <li class="inline-block">A/B Testing</li>
+              <li class="inline-block">Analytics</li>
             </ul>
           </div>
           <div class="hidden sm:block sm:col-span-3 md:col-span-4 lg:col-span-6 xl:col-span-7 2xl:col-span-8">
@@ -52,6 +51,20 @@
       </div>
       <!-- Container 768 -->
       <div class="px-3 container lg:max-w-3xl mx-auto delay-[600ms] duration-[600ms] taos:translate-y-[50px] taos:opacity-0">
+        <div class="grid md:grid-cols-3 gap-12 mt-12">
+          <div>
+            <p class="text-2xl font-medium">Problem</p>
+            <p class="text-lg mt-4">Launch a new credits-based pricing model for self-serve customers with a purchase flow that converts better.</p>
+          </div>
+          <div>
+            <p class="text-2xl font-medium">My role</p>
+            <p class="text-lg mt-4">Lead Product Designer: research, concepts, usability testing, final UI and front-end QA, working with PM, research, content and engineering.</p>
+          </div>
+          <div>
+            <p class="text-2xl font-medium">Result</p>
+            <p class="text-lg mt-4">20% more users adopted the new plan; shipped the in-product and website pricing pages.</p>
+          </div>
+        </div>
         <h2 class="mt-16 text-accent text-4xl">The Problem</h2>
         <p class="text-lg mt-4">Sauce Labs, the world's largest continuous testing cloud of web and mobile applications, wanted to introduce a new credits-based billing model to their self-serve customers. They had the <span class="font-semibold">product goal</span> of increasing the number of paying customers, and the <span class="font-semibold">business goal</span> of increasing revenue. The Billing product team was tasked with delivering a new purchase flow.</p>
         <p class="text-lg mt-6">As the lead product designer, I established the <span class="font-semibold">design goal</span> of providing a frictionless purchase flow that converted higher than the previous one. To deliver this project I worked directly with a product manager, another product designer, a content writer, a UX Researcher, and several developers. <span class="font-semibold">Stakeholders</span> were the Director of Customer Experience and the Chief Product Officer.</p>
@@ -67,10 +80,10 @@
         <p class="text-lg mt-4">The billing team wanted to <span class="font-semibold">validate if our users were interested in a credits-based model</span>. To get feedback, I've designed a call to action on our product pricing page, which asked if they would like to try a credits-based plan. That led to a survey, which I created with the PM. We could <span class="font-semibold">observe</span> that there was interest from users to try a credits-based model; that users primarily think of testing in terms of duration of execution; and that users need to be able to monitor their usage to not go over the limit. The observations brought confidence to the team and insights into essential features.</p>
 
         <h2 class="mt-12 text-3xl">Competitive Analysis</h2>
-        <p class="text-lg mt-4">I started with a <span class="font-semibold">discovery of how SaSS services are presenting credit-based plans</span> and their purchase flows. I also analyzed how our competitors presented their plans and checkout, as well as some well-established SaSS products for developers. <span class="font-semibold">Findings</span>: On Pricing pages you can see a pattern of highlighting one plan among three or four, a list of features, a more detailed breakdown of cost, and a FAQ.</p>
+        <p class="text-lg mt-4">I started with a <span class="font-semibold">discovery of how SaaS services are presenting credit-based plans</span> and their purchase flows. I also analyzed how our competitors presented their plans and checkout, as well as some well-established SaaS products for developers. <span class="font-semibold">Findings</span>: On Pricing pages you can see a pattern of highlighting one plan among three or four, a list of features, a more detailed breakdown of cost, and a FAQ.</p>
         <figure class="mt-8">
-          <img src="dist/img/sl-billing-analysis.jpg" alt="Screenshots of pricing pages of SaSS products" class="rounded-2xl">
-          <figcaption class="mt-4 text-medium">Screenshots of pricing pages of SaSS products.</figcaption>
+          <img src="dist/img/sl-billing-analysis.jpg" alt="Screenshots of pricing pages of SaaS products" class="rounded-2xl">
+          <figcaption class="mt-4 text-medium">Screenshots of pricing pages of SaaS products.</figcaption>
         </figure>
 
         <h2 class="mt-12 text-3xl">Ideation: Team Workshop</h2>
@@ -80,7 +93,7 @@
         <h2 class="mt-12 text-3xl">Scenarios and User Flows</h2>
         <p class="text-lg mt-4">I used <span class="font-semibold">persona-based scenarios</span> to envision positive experiences of our users with the product, which opened up to different ideas. After that, I created <span class="font-semibold">user flows</span> to make sure all interactions were accounted for.</p>
         <figure class="mt-8">
-          <img src="dist/img/sl-billing-scenario.jpg" alt="Screenshots of pricing pages of SaSS products" class="rounded-2xl">
+          <img src="dist/img/sl-billing-scenario.jpg" alt="Persona-based scenario and user flow" class="rounded-2xl">
           <figcaption class="mt-4 text-medium">Example of persona-based scenario and user flow.</figcaption>
         </figure>
 
@@ -165,27 +178,37 @@
             <li>Prototyping and testing helped us understand the user experience and feel confident in which direction to go.</li>
             <li>Pair design was initially challenging but elevated the quality of the delivered UIs.</li>
             <li>Close work with engineers was effective as UIs looked very similar to the designs.</li>
-            <li>Even though the new plan was converting better (higher number of subscriptions), it was bringing less revenue. By the time I stopped working on the project, we were experimenting with ways to increase revenue.</li>
+            <li>The new plan increased adoption by 20%. Pricing levels, set outside of design, didn't yet deliver the revenue target, and the team was experimenting with pricing adjustments when I left the project.</li>
           </ul>      
         </section> 
-        <hr class="mt-16 border-slate-200">  
-        
+        <hr class="mt-16 border-slate-200">
+      </div>
+
+      <!-- Container 1024 -->
+      <div class="px-3 container lg:max-w-5xl mx-auto">
         <!-- More Projects -->
         <div class="delay-[150ms] duration-[600ms] taos:translate-y-[50px] taos:opacity-0">
           <h2 class="mt-16 text-accent text-4xl">More Projects</h2>
-          <div class="mt-8 grid gap-6 md:grid-cols-2">
+          <div class="mt-8 grid gap-6 md:grid-cols-3">
+            <a href="resource-planner.html" class="rounded-2xl bg-background hover:bg-violet-100 pb-8 block transition duration-300 overflow-hidden">
+              <img src="dist/img/planner-card.png" alt="Laptop showing the Kvalitetskontroll Resource Planner" class="hover:scale-110 transition duration-300">
+              <div class="px-6 xl:px-10">
+                <h3 class="text-xl xl:text-2xl font-medium">Kvalitetskontroll Resource Planner</h3>
+                <p class="mt-2 uppercase text-medium">Product Discovery &#183; Product Design</p>
+              </div>
+            </a>
             <a href="awake-app.html" class="rounded-2xl bg-background hover:bg-violet-100 pb-8 block transition duration-300">
               <img src="dist/img/awake.png" alt="iPhone with the Awake application" class="hover:scale-110 transition duration-300">
               <div class="px-6 xl:px-10">
                 <h3 class="text-xl xl:text-2xl font-medium">Awake mobile application</h3>
-                <p class="mt-2 uppercase text-medium">Product Design &#183; Case Study</p>
+                <p class="mt-2 uppercase text-medium">Product Design</p>
               </div>
             </a>
             <a href="bhakti-marga-website.html" class="rounded-2xl bg-background hover:bg-violet-100 pb-8 block transition duration-300">
               <img src="dist/img/bm-website.png" alt="iPad with the Bhakti Marga website" class="hover:scale-110 transition duration-300">
               <div class="px-6 xl:px-10">
                 <h3 class="text-xl xl:text-2xl font-medium">Bhakti Marga website</h3>
-                <p class="mt-2 uppercase text-medium">UI/UX Design &#183; Case Study</p>
+                <p class="mt-2 uppercase text-medium">UI/UX Design</p>
               </div>
             </a>
           </div>
@@ -198,8 +221,8 @@
           <h2 class="text-4xl text-center">Interested in working together?</h2>
           <p class="text-lg text-center mt-4">Drop me a line and I'll be happy to get back to you :)</p>
           <div class="text-center mt-10">
-            <a href="mailto:gabrielc.cardoso@gmail.com" class="inline-block text-xl font-medium px-6 py-3 text-white bg-accent hover:bg-accentHover rounded-xl border-accent hover:border-accentHover border-2 m-2 transition duration-300">Contact Me</a>
-            <a href="https://drive.google.com/file/d/1zgyxDFRftvnjLTEnl08eLaLY6-R9ZcaF/view?usp=sharing" target="_blank" class="inline-block text-xl font-medium px-6 py-3 text-accent hover:bg-accentHover hover:text-white rounded-xl border-accent hover:border-accentHover border-2 m-2 transition duration-300">View my CV</a>
+            <a href="mailto:gabrielcardosodesign@gmail.com" class="inline-block text-xl font-medium px-6 py-3 text-white bg-accent hover:bg-accentHover rounded-xl border-accent hover:border-accentHover border-2 m-2 transition duration-300">Contact Me</a>
+            <a href="https://www.linkedin.com/in/gabrielcardoso/" target="_blank" class="inline-block text-xl font-medium px-6 py-3 text-accent hover:bg-accentHover hover:text-white rounded-xl border-accent hover:border-accentHover border-2 m-2 transition duration-300">View my LinkedIn</a>
           </div>
         </div>
       </section>
