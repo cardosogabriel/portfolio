@@ -56,14 +56,18 @@
       <!-- Container 768 -->
       <div class="px-3 container lg:max-w-3xl mx-auto delay-[600ms] duration-[600ms] taos:translate-y-[50px] taos:opacity-0">
         <!-- Summary -->
-        <div class="mt-12 grid md:grid-cols-3 gap-6 text-lg">
+        <div class="mt-12 grid md:grid-cols-2 gap-6 text-lg">
+          <div>
+            <p class="font-semibold">Context</p>
+            <p class="mt-2">Kvalitetskontroll is a SaaS for construction companies in Norway, with solutions for quality control, documentation and project management.</p>
+          </div>
           <div>
             <p class="font-semibold">Problem</p>
-            <p class="mt-2">Construction companies were planning their people in spreadsheets and across several tools, while competitors already offered a built-in resource planner.</p>
+            <p class="mt-2">Construction companies were planning their people in spreadsheets and across several tools, while some competitors already offered a built-in resource planner.</p>
           </div>
           <div>
             <p class="font-semibold">My role</p>
-            <p class="mt-2">Lead Product Designer, also acting as product manager: defined OKRs, led discovery and a cross-functional team of 9 from concept to launch. Part of the product team for nearly 3 years (2024–2026), first as Senior Product Designer.</p>
+            <p class="mt-2">Lead Product Designer, also acting as product manager: defined OKRs, led discovery and a cross-functional team of 9 from concept to launch. Part of the R&amp;D team for nearly 3 years (2024–2026), first as Senior Product Designer.</p>
           </div>
           <div>
             <p class="font-semibold">Result</p>
@@ -94,10 +98,28 @@
         </figure>
 
         <h2 class="mt-12 text-3xl">Usability Testing</h2>
-        <p class="text-lg mt-4">Before launch, I ran <span class="font-semibold">usability tests with 5 customer managers</span>. Most found the Resource Planner good-looking, easy to use and intuitive: 4 of the 5 tasks were completed efficiently by all participants. One task, <span class="font-semibold">adding a demand</span>, showed clear usability problems, which we fixed by changing its naming and placement in the UI. The sessions also surfaced <span class="font-semibold">21 opportunities</span> from participants' wants and needs.</p>
+        <p class="text-lg mt-4">Before launch, I ran <span class="font-semibold">usability tests with 5 customer managers</span>. Most found the Resource Planner good-looking, easy to use and intuitive: 4 of the 5 tasks were completed efficiently by all participants. One task, <span class="font-semibold">adding a staffing target</span>, showed clear usability problems, which we fixed by changing its label. The sessions also surfaced <span class="font-semibold">21 opportunities</span> from participants' wants and needs.</p>
 
+      </div>
+
+      <!-- Container 1024 -->
+      <div class="px-3 container lg:max-w-5xl mx-auto">
+        <div class="mt-8 grid md:grid-cols-2 gap-6">
+          <figure>
+            <img src="dist/img/planner-staffing-target-before.png" alt="Before: the row labeled Demand / Status, with the add button" class="w-full rounded-2xl border border-slate-200">
+            <figcaption class="mt-4 text-medium">Before: the label “Demand / Status” was unclear to participants.</figcaption>
+          </figure>
+          <figure>
+            <img src="dist/img/planner-staffing-target-after.png" alt="After: the row labeled Staffing target / Gap, with the add button" class="w-full rounded-2xl border border-slate-200">
+            <figcaption class="mt-4 text-medium">After: renamed to “Staffing target / Gap”.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Container 768 -->
+      <div class="px-3 container lg:max-w-3xl mx-auto">
         <h2 class="mt-12 text-3xl">Pilot, Launch and Continuous Discovery</h2>
-        <p class="text-lg mt-4">We <span class="font-semibold">piloted the module in December 2025</span> and interviewed 4 pilot companies before the <span class="font-semibold">broad launch in March 2026</span>. Through Q3, I interviewed 7 more companies. Together with feedback from customer success and the in-app feedback form, all insights landed in Productboard, where I used its AI to help sort them, <span class="font-semibold">categorized them and used them to prioritize the roadmap</span>, delivering 11 of the 12 most-requested features.</p>
+        <p class="text-lg mt-4">We <span class="font-semibold">piloted the module from December 2025 to February 2026</span> and interviewed 4 pilot companies before the <span class="font-semibold">broad launch in March 2026</span>. Through Q3, I interviewed 7 more companies on a regular basis. Together with feedback from customer success and the in-app feedback form, all insights landed in Productboard, where I used its AI to help sort them, <span class="font-semibold">categorized them and used them to prioritize the roadmap</span>, delivering 11 of the 12 most-requested features.</p>
         <figure class="mt-8">
           <img src="dist/img/planner-productboard.png" alt="Resource planner feature requests in Productboard, sorted by number of customer insights" class="rounded-2xl border border-slate-200">
           <figcaption class="mt-4 text-medium">Customer insights categorized in Productboard. Features marked in green have shipped.</figcaption>
@@ -106,7 +128,7 @@
         <h2 class="mt-16 text-accent text-4xl">Design</h2>
 
         <h2 class="mt-12 text-3xl">From a Timeline to a Planning Workspace</h2>
-        <p class="text-lg mt-4">The initial design, based on earlier product requirements, showed only a <span class="font-semibold">projects timeline</span>. Discovery showed that this wasn't enough: to staff a project, managers need to see who is available at the same time. So I made two key decisions:</p>
+        <p class="text-lg mt-4">Before I joined the project, a product manager had defined that the first milestone could be released with only a <span class="font-semibold">projects timeline</span>. The customer interviews showed that this wasn't enough: to staff a project, managers need to see who is available at the same time. So I made two key decisions:</p>
         <ul class="text-lg mt-4 list-disc list-outside pl-6">
           <li><span class="font-semibold">Workers below the timeline</span>, so managers can see people's availability while planning projects.</li>
           <li><span class="font-semibold">Switching between a projects view and a workers view</span>, answering the two core questions: "Who is working on this project?" and "What is this person working on?"</li>
@@ -116,30 +138,64 @@
       <!-- Container 1536 -->
       <div class="px-3 container mx-auto">
         <figure class="mt-8">
-          <div class="grid md:grid-cols-2 gap-6">
-            <img src="dist/img/planner-projects-view.png" alt="Resource planner projects view, with a project timeline and its scheduled workers" class="rounded-2xl border border-slate-200">
-            <img src="dist/img/planner-workers-view.png" alt="Resource planner workers view, with each worker's projects and absences" class="rounded-2xl border border-slate-200">
-          </div>
-          <figcaption class="mt-4 text-medium">Projects view (left) and workers view (right).</figcaption>
+          <img src="dist/img/planner-projects-view.png" alt="Resource planner projects view, with a project timeline and its scheduled workers" class="w-full rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">Projects view: a project timeline with its scheduled workers below.</figcaption>
+        </figure>
+        <figure class="mt-12">
+          <img src="dist/img/planner-workers-view.png" alt="Resource planner workers view, with each worker's projects and absences" class="w-full rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">Workers view: each worker's projects and absences.</figcaption>
         </figure>
       </div>
 
       <!-- Container 768 -->
       <div class="px-3 container lg:max-w-3xl mx-auto">
         <h2 class="mt-12 text-3xl">Iterating After Launch</h2>
-        <p class="text-lg mt-4">After launch, we kept shipping improvements based on what we learned: <span class="font-semibold">project phases, external workers, a daily summary and staffing targets</span>. I showed each one to customers during interviews before it shipped, and incorporated their feedback into the final solution.</p>
+        <p class="text-lg mt-4">After launch, we kept shipping improvements based on what we learned. <span class="font-semibold">Project colors, project phases, daily summary and schedule team</span> are some of them. I showed each one to customers during interviews before it shipped, and incorporated their feedback into the final solution.</p>
+      </div>
+
+      <!-- Container 1024 -->
+      <div class="px-3 container lg:max-w-5xl mx-auto">
+        <figure class="mt-8">
+          <img src="dist/img/planner-colors.png" alt="Project bars in the timeline, each in a different color" class="w-full rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">Color-coded projects, so managers can tell them apart at a glance. Project phases and schedules follow the project color.</figcaption>
+        </figure>
+        <figure class="mt-12">
+          <img src="dist/img/planner-project-phases.png" alt="A project in the timeline split into three phases: roofing, internal painting and external painting, with a connection between two of them" class="w-full rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">Project phases break a project into steps that can be connected or independent.</figcaption>
+        </figure>
+        <figure class="mt-12">
+          <img src="dist/img/planner-daily-summary.png" alt="Daily summary row showing, for each day, how many workers are free, scheduled or absent" class="w-full rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">The daily summary in the Workers view informs managers how many workers are free, scheduled or absent each day.</figcaption>
+        </figure>
+        <figure class="mt-12">
+          <img src="dist/img/planner-schedule-team.png" alt="Schedule team dialog with team, project, schedule period and working hours" class="w-full rounded-2xl">
+          <figcaption class="mt-4 text-medium">Schedule team assigns a whole team to a project, a phase or a custom period in one step, saving clicks.</figcaption>
+        </figure>
       </div>
 
       <!-- Container 1536 -->
       <div class="px-3 container mx-auto">
-        <figure class="mt-8">
-          <img src="dist/img/planner-computer-frame.png" alt="Laptop showing the resource planner with project phases, staffing targets and an external worker" class="rounded-2xl">
-          <figcaption class="mt-4 text-medium">Project phases, staffing targets and external workers, shipped after launch.</figcaption>
+        <figure class="mt-12">
+          <img src="dist/img/planner-final.png" alt="Resource planner projects view with project phases, a staffing target row and an external worker" class="rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">A recent version of the planner, with settings, project phases, staffing targets and external workers.</figcaption>
         </figure>
       </div>
 
       <!-- Container 768 -->
       <div class="px-3 container lg:max-w-3xl mx-auto">
+        <h2 class="mt-12 text-3xl">Mobile</h2>
+        <p class="text-lg mt-4">Construction workers have access to their work schedules on mobile. They can see at a glance where they have to work today, and with whom, which helps them organize transportation. By expanding a card, they can see all the project details, including a note written for them.</p>
+        <div class="mt-8 grid grid-cols-2 gap-6">
+          <figure>
+            <img src="dist/img/planner-mobile-cards.png" alt="My work schedule on mobile, with today's and upcoming projects as cards" class="w-full rounded-2xl border border-slate-200">
+            <figcaption class="mt-4 text-medium">My work schedule shows today's and upcoming projects as cards.</figcaption>
+          </figure>
+          <figure>
+            <img src="dist/img/planner-mobile-card-expanded.png" alt="An expanded schedule card with hours, note, co-workers, project address and project manager" class="w-full rounded-2xl border border-slate-200">
+            <figcaption class="mt-4 text-medium">An expanded card shows hours, the note, coworkers, and all relevant project information.</figcaption>
+          </figure>
+        </div>
+
         <h2 class="mt-16 text-accent text-4xl">AI in My Process</h2>
         <p class="text-lg mt-4">AI was part of how I worked, not only part of the product. I used Claude to help me <span class="font-semibold">draft the specifications of complex features</span>, and to <span class="font-semibold">generate design solutions that I then curated and refined</span>. In Productboard, I used its AI to help sort customer feedback from interviews, customer success and the in-app form, which made it faster to spot patterns and prioritize the roadmap.</p>
 
