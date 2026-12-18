@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Systems: Sauce Labs and Kvalitetskontroll &#183; Gabriel Cardoso</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NS84YSG70V"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-NS84YSG70V');
+    </script>
+    <link rel="stylesheet" href="dist/css/style.css">
+    <link rel="icon" type="image/png" href="dist/img/favicon.png">
+    <script>document.documentElement.classList.add('js')</script>
+  </head>
+  <body class="text-gray-900">
+    <header>
+      <section class="pt-6 px-3 sm:p-8 flex flex-col sm:flex-row justify-between items-center">
+        <h1>
+          <a href="index.html" class="text-xl font-medium tracking-tight">Gabriel<span class="text-accent">Cardoso</span></a>
+        </h1>
+        <nav class="space-x-4 pt-2 pb-6 sm:p-0" aria-label="main">
+          <a href="index.html" class="px-1 leading-8 inline-block hover:border-b-2 hover:border-accent">Home</a>
+          <a href="index.html#projects" class="border-b-2 border-accent px-1 leading-8 inline-block">Projects</a>
+          <a href="https://www.linkedin.com/in/gabrielcardoso/" target="_blank" class="px-1 leading-8 inline-block hover:border-b-2 hover:border-accent transition duration-300">LinkedIn</a>
+        </nav>
+      </section>
+    </header>
+    <main class="pb-8">
+      <!-- Header -->
+      <div class="px-3 delay-[300ms] duration-[600ms] taos:translate-y-[50px] taos:opacity-0">
+        <section id="project-header" class="container mx-auto grid grid-cols-12 bg-gradient-to-bl from-violet-100 to-lime-100 from-50% to-110% rounded-2xl sm:h-72 md:h-64 overflow-hidden">
+          <div class="p-6 sm:py-10 sm:pl-10 col-span-12 sm:col-span-9 md:col-span-8 lg:col-span-6 xl:col-span-5 2xl:col-span-4">
+            <h1 class="text-3xl sm:text-4xl">Design Systems</h1>
+            <p class="mt-2 text-xl">Sauce Labs and Kvalitetskontroll</p>
+            <ul class="mt-6 sm:mt-10 text-lg">
+              <li class="inline-block">UI Audit</li>
+              <li class="inline-block">Foundations</li>
+              <li class="inline-block">Design Tokens</li>
+              <li class="inline-block">Components</li>
+              <li class="inline-block">Documentation</li>
+              <li class="inline-block">Design QA</li>
+            </ul>
+          </div>
+          <div class="hidden sm:block relative overflow-hidden sm:col-span-3 md:col-span-4 lg:col-span-6 xl:col-span-7 2xl:col-span-8">
+            <img src="dist/img/ds-header.png" alt="Design system components in perspective: tabs, alert, dropdown, empty state, copy field and pagination" class="absolute right-0 top-1/2 -translate-y-1/2 w-[800px] h-auto max-w-none">
+          </div>
+        </section>
+      </div>
+      <!-- Container 768 -->
+      <div class="px-3 container lg:max-w-3xl mx-auto delay-[600ms] duration-[600ms] taos:translate-y-[50px] taos:opacity-0">
+        <div class="grid md:grid-cols-2 gap-12 mt-12">
+          <div>
+            <p class="text-2xl font-medium">Context</p>
+            <p class="text-lg mt-4">Two B2B SaaS products: <span class="font-semibold">Sauce Labs</span>, a continuous testing cloud for web and mobile apps, and <span class="font-semibold">Kvalitetskontroll</span>, a quality control and project management SaaS for construction companies in Norway.</p>
+          </div>
+          <div>
+            <p class="text-2xl font-medium">Problem</p>
+            <p class="text-lg mt-4">In both products, the UI had grown inconsistent, with no clear definitions for color and typography. Sauce Labs had an outdated component library; Kvalitetskontroll had repeated color tokens, custom CSS for text, and 20+ types of buttons.</p>
+          </div>
+          <div>
+            <p class="text-2xl font-medium">My role</p>
+            <p class="text-lg mt-4"><span class="font-semibold">Sauce Labs, 2021&#8211;23:</span> lead designer of the design system, first as Product Visual Designer, later promoted to Senior Product Designer. <span class="font-semibold">Kvalitetskontroll, 2024&#8211;26:</span> Senior Product Designer, promoted to Lead, building the system on top of the parent company's.</p>
+          </div>
+          <div>
+            <p class="text-2xl font-medium">Result</p>
+            <p class="text-lg mt-4"><span class="font-semibold">Sauce Labs:</span> 50+ components, each with UI in Figma, code in Storybook and documentation, adopted by 4 product teams. <span class="font-semibold">Kvalitetskontroll:</span> 40+ components, each with UI in Figma, code in Storybook and documentation, with more consistent UIs delivered faster.</p>
+          </div>
+        </div>
+
+        <h2 class="mt-16 text-accent text-4xl">UI Audit</h2>
+        <p class="text-lg mt-4">At Kvalitetskontroll, I started with a <span class="font-semibold">UI audit</span>. It showed inconsistencies all around the product:</p>
+        <ul class="text-lg mt-4 list-disc list-outside pl-6">
+          <li><span class="font-semibold">Colors:</span> 60+ color tokens spread across 4 files, many of them repeated or with similar meanings.</li>
+          <li><span class="font-semibold">Typography:</span> no scale or text styles defined. Every text had its own custom CSS.</li>
+          <li><span class="font-semibold">Buttons:</span> 20+ types of buttons in different shapes, colors and typography, with no principles on what to use when.</li>
+        </ul>
+      </div>
+
+      <!-- Container 1536 -->
+      <div class="px-3 container mx-auto">
+        <div class="grid md:grid-cols-2 gap-8 mt-8 items-start">
+          <figure>
+            <img src="dist/img/ds-kk-audit.png" alt="Audit of the different button styles found across Kvalitetskontroll" class="w-full rounded-2xl border border-slate-200">
+            <figcaption class="mt-4 text-medium">Before: buttons found in the Kvalitetskontroll audit. Most were not captured on a retina display.</figcaption>
+          </figure>
+          <figure>
+            <img src="dist/img/ds-kk-buttons.png" alt="Redesigned button component with types, colors, sizes, states and icon options" class="w-full rounded-2xl border border-slate-200">
+            <figcaption class="mt-4 text-medium">After: one button component with 4 types, 3 colors, 2 sizes, 6 states and icon options.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Container 768 -->
+      <div class="px-3 container lg:max-w-3xl mx-auto">
+
+        <h2 class="mt-16 text-accent text-4xl">Foundations and Tokens</h2>
+        <p class="text-lg mt-4">At Sauce Labs, before building components, I defined the <span class="font-semibold">foundations</span>: colors, typography, iconography and the other basics every component would rely on.</p>
+        <p class="text-lg mt-6">At Kvalitetskontroll, I replaced the scattered color tokens with a <span class="font-semibold">clear set of color tokens</span>, and defined a <span class="font-semibold">typography scale and text styles</span>.</p>
+      </div>
+
+      <!-- Container 1536 -->
+      <div class="px-3 container mx-auto">
+        <div class="grid md:grid-cols-2 gap-8 mt-8 items-start">
+          <figure>
+            <img src="dist/img/ds-typography.png" alt="Kvalitetskontroll type scale with heading and title styles" class="w-full rounded-2xl border border-slate-200">
+            <figcaption class="mt-4 text-medium">The type scale, with a style for each heading and title level.</figcaption>
+          </figure>
+          <figure>
+            <img src="dist/img/ds-tokens.png" alt="Typography tokens in CSS for font family, size, weight and line height" class="w-full rounded-2xl border border-slate-200">
+            <figcaption class="mt-4 text-medium">Typography tokens in code: font sizes, weights, line heights and heading styles.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Container 768 -->
+      <div class="px-3 container lg:max-w-3xl mx-auto">
+
+        <h2 class="mt-16 text-accent text-4xl">Components</h2>
+        <p class="text-lg mt-4">At Sauce Labs, <span class="font-semibold">the button was the first component</span>. Over two years, the library grew to <span class="font-semibold">more than 50 components</span>.</p>
+        <figure class="mt-8">
+          <img src="dist/img/ds-components.png" alt="Sample of Sauce Labs components: tabs, alert, empty state, dropdown, tag, badges, copy field and pagination" class="w-full rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">A sample of Sauce Labs components: tabs, alert, empty state, dropdown, tag, badges, copy field and pagination.</figcaption>
+        </figure>
+        <p class="text-lg mt-6">Kvalitetskontroll is part of <span class="font-semibold">Smartcraft</span>, which has its own design system. Instead of reinventing it, I based our system on Smartcraft's, with the customizations needed to fit our brand. The codebase stayed our own, since our apps use different languages. The library now has <span class="font-semibold">40+ components</span>, which I use in Figma and developers use in code.</p>
+
+        <h2 class="mt-16 text-accent text-4xl">Contribution Model</h2>
+        <p class="text-lg mt-4">At Sauce Labs, to scale beyond my own work, I created a <span class="font-semibold">design system flow</span> that detailed each step, from prioritization to launch, and how other designers could contribute.</p>
+      </div>
+
+      <!-- Container 1024 -->
+      <div class="px-3 container lg:max-w-5xl mx-auto">
+        <figure class="mt-8">
+          <img src="dist/img/ds-flow.png" alt="Sauce Labs design system flow, from audit and concept to feedback and component API" class="w-full rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">Part of the design system flow: from audit and concept, to feedback from designers and engineers, to agreeing on the component API with developers.</figcaption>
+        </figure>
+      </div>
+
+      <!-- Container 768 -->
+      <div class="px-3 container lg:max-w-3xl mx-auto">
+
+        <blockquote class="mt-8">
+          <p class="text-lg pl-5 border-l-4 border-violet-100">&ldquo;Gabriel showed immense skill in setting up processes and the contribution model around our design system.&rdquo;</p>
+          <footer class="mt-4 text-medium">Marija Stupar, Principal Product Designer at Sauce Labs</footer>
+        </blockquote>
+
+        <h2 class="mt-16 text-accent text-4xl">Documentation</h2>
+        <p class="text-lg mt-4">In both systems, each component got <span class="font-semibold">lightweight documentation</span>: enough for designers and developers to use it correctly, without becoming a burden to maintain.</p>
+        <figure class="mt-8">
+          <img src="dist/img/ds-documentation.png" alt="Kvalitetskontroll button documentation with usage rules for button groups and examples" class="w-full rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">Kvalitetskontroll button documentation: usage rules for button groups, with examples from the product.</figcaption>
+        </figure>
+
+        <h2 class="mt-16 text-accent text-4xl">Design QA in Storybook</h2>
+        <p class="text-lg mt-4">In both systems, after developers implemented a component, I reviewed it in <span class="font-semibold">Storybook</span> against the design, checking variants, states and details before it reached the product teams.</p>
+      </div>
+
+      <!-- Container 1024 -->
+      <div class="px-3 container lg:max-w-5xl mx-auto">
+        <figure class="mt-8">
+          <img src="dist/img/ds-storybook.png" alt="Kvalitetskontroll alert component in Storybook, with its variants and props" class="w-full rounded-2xl border border-slate-200">
+          <figcaption class="mt-4 text-medium">The Kvalitetskontroll alert component in Storybook, with its variants and props.</figcaption>
+        </figure>
+      </div>
+
+      <!-- Container 768 -->
+      <div class="px-3 container lg:max-w-3xl mx-auto">
+
+        <!-- Adoption in the Product: hidden until screens are added -->
+        <div class="hidden">
+        <h2 class="mt-16 text-accent text-4xl">Adoption in the Product</h2>
+        <p class="text-lg mt-4">A design system has no value if it isn't used. At Sauce Labs, the system was <span class="font-semibold">adopted by the 4 product teams</span>, assisted by the designer of each team.</p>
+        <p class="text-lg mt-6">At Kvalitetskontroll, we decided that <span class="font-semibold">new UIs were built with the new components</span>, and I spent time applying the components to older UIs myself, through <span class="font-semibold">pull requests in code</span>. Below are a few of the results: older screens were redesigned, while more recent ones just received the updated components.</p>
+        </div>
+
+        <section>
+          <h2 class="mt-16 text-accent text-4xl">Takeaways</h2>
+          <ul class="text-lg mt-4 list-disc list-outside pl-6">
+            <li><span class="font-semibold">Legacy products benefit the most.</span> A design system makes the engineering team more productive and improves the experience for end users.</li>
+            <li><span class="font-semibold">Adopt gradually.</span> It's impossible to update everything at once. With the design system running alongside other projects and priorities, gradual adoption made sense.</li>
+            <li><span class="font-semibold">Agree on the API early.</span> Discussing the component API with engineers before the final design reduces rework, and design QA makes sure components look and behave as designed.</li>
+            <li><span class="font-semibold">Figma, docs and code.</span> Having every component in Figma, documented, and in code serves designers and engineers alike.</li>
+            <li><span class="font-semibold">Open it for contribution.</span> Letting others contribute speeds up both production and adoption.</li>
+          </ul>
+        </section>
+        <hr class="mt-16 border-slate-200">
+      </div>
+
+      <!-- Container 1024 -->
+      <div class="px-3 container lg:max-w-5xl mx-auto">
+        <!-- More Projects -->
+        <div class="delay-[150ms] duration-[600ms] taos:translate-y-[50px] taos:opacity-0">
+          <h2 class="mt-16 text-accent text-4xl">More Projects</h2>
+          <div class="mt-8 grid gap-6 md:grid-cols-3">
+            <a href="resource-planner.html" class="rounded-2xl bg-background hover:bg-violet-100 pb-8 block transition duration-300 overflow-hidden">
+              <img src="dist/img/planner-card.png" alt="Laptop showing the Kvalitetskontroll Resource Planner" class="hover:scale-110 transition duration-300">
+              <div class="px-6 xl:px-10">
+                <h3 class="text-xl xl:text-2xl font-medium">Kvalitetskontroll Resource Planner</h3>
+                <p class="mt-2 uppercase text-medium">Product Discovery &#183; Product Design &#183; 2025&#8211;26</p>
+              </div>
+            </a>
+            <a href="awake-app.html" class="rounded-2xl bg-background hover:bg-violet-100 pb-8 block transition duration-300">
+              <img src="dist/img/awake.png" alt="iPhone with the Awake application" class="hover:scale-110 transition duration-300">
+              <div class="px-6 xl:px-10">
+                <h3 class="text-xl xl:text-2xl font-medium">Awake mobile application</h3>
+                <p class="mt-2 uppercase text-medium">Product Design</p>
+              </div>
+            </a>
+            <a href="sauce-labs-billing.html" class="rounded-2xl bg-background hover:bg-violet-100 pb-8 block transition duration-300 overflow-hidden">
+              <img src="dist/img/sl-billing.png" alt="MacBook with the Sauce Labs pricing page" class="hover:scale-110 transition duration-300">
+              <div class="px-6 xl:px-10">
+                <h3 class="text-xl xl:text-2xl font-medium">Sauce Labs Pricing &amp; Checkout</h3>
+                <p class="mt-2 uppercase text-medium">Product Design &#183; 2022&#8211;23</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interested in working together? -->
+      <section class="mx-3">
+        <div class="mt-16 mx-auto p-12 container bg-gradient-to-bl from-violet-100 to-lime-100 from-50% to-110% rounded-2xl ">
+          <h2 class="text-4xl text-center">Interested in working together?</h2>
+          <p class="text-lg text-center mt-4">Drop me a line and I'll be happy to get back to you :)</p>
+          <div class="text-center mt-10">
+            <a href="mailto:gabrielcardosodesign@gmail.com" class="inline-block text-xl font-medium px-6 py-3 text-white bg-accent hover:bg-accentHover rounded-xl border-accent hover:border-accentHover border-2 m-2 transition duration-300">Contact Me</a>
+            <a href="https://www.linkedin.com/in/gabrielcardoso/" target="_blank" class="inline-block text-xl font-medium px-6 py-3 text-accent hover:bg-accentHover hover:text-white rounded-xl border-accent hover:border-accentHover border-2 m-2 transition duration-300">View my LinkedIn</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <div class="mx-3">
+        <div class="container mx-auto">
+          <hr class="mt-16 border-slate-200">  
+          <p class="text-medium text-sm mt-4 text-center">Designed with <span class="text-accent">&#x2665;</span> in Figma. Coded with fun with Tailwind CSS.</p>
+        </div>  
+      </div>
+      
+      <!-- Go to Top -->
+      <div class="fixed bottom-8 right-8">
+        <a href="#" id="scroll-to-top" class="bg-accent hover:bg-accentHover rounded-full w-16 h-16 flex items-center justify-center drop-shadow-md opacity-0 transition duration-300">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="white" class="h-8"><!--! Font Awesome Pro 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d="M6.101 261.899L25.9 281.698c4.686 4.686 12.284 4.686 16.971 0L198 126.568V468c0 6.627 5.373 12 12 12h28c6.627 0 12-5.373 12-12V126.568l155.13 155.13c4.686 4.686 12.284 4.686 16.971 0l19.799-19.799c4.686-4.686 4.686-12.284 0-16.971L232.485 35.515c-4.686-4.686-12.284-4.686-16.971 0L6.101 244.929c-4.687 4.686-4.687 12.284 0 16.97z"/></svg>    
+        </a>
+      </div>
+    </main>
+    <script src="dist/js/script.js"></script>
+    <script src="https://unpkg.com/taos@1.0.5/dist/taos.js"></script>
+  </body>
+</html>
